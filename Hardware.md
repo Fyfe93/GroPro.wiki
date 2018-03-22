@@ -15,4 +15,5 @@ Due to the amount of LEDs being used, along with four LED driver ICs, a high pow
 The following section details the process and thoughts behind the PCB design for the system.
 ## Ambient Light sensor
 The PCB design for the OPT3001 is simply a breakout board for the sensor, with a decoupling capacitor. It is recommended to use pull-up resistors with the I2C pins however, as the Raspberry PI GPIO pins have pull-up resistors, these are not included.
+
 _Note: When soldering the OPT3001 to the board, extreme care should be taken as the device is static sensitive. The pins are also located beneath the device so a reflow method (e.g. hot air, oven, hotplate) should be used_
