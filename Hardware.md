@@ -12,3 +12,7 @@ The RGB LEDs are driven through the SPI interface of the [MAX7221](https://datas
 # Power
 Due to the amount of LEDs being used, along with four LED driver ICs, a high power source is required. In order to allow scalability, a 12V 5A DC source is used. This powers the entirety of the system, including the Raspberry Pi. Reverse polarity protection is provided through the [IRF4905](https://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c) P-channel MOSFET. This device has a very low on resistance (20mohm), meaning there is a very low voltage drop. This is then regulated to provide the 5V for the system.
 # PCB Design
+The following section details the process and thoughts behind the PCB design for the system.
+## Ambient Light sensor
+The PCB design for the OPT3001 is simply a breakout board for the sensor, with a decoupling capacitor. It is recommended to use pull-up resistors with the I2C pins however, as the Raspberry PI GPIO pins have pull-up resistors, these are not included.
+_Note: When soldering the OPT3001 to the board, extreme care should be taken as the device is static sensitive. The pins are also located beneath the device so a reflow method (e.g. hot air, oven, hotplate) should be used_
