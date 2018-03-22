@@ -8,7 +8,8 @@ Texas Instruments [OPT3001](http://www.ti.com/lit/ds/symlink/opt3001.pdf) IC is 
 The output LED array consists of a mix of UV, RGB and IR LEDs. This is in order to account for as much of the wavespecturm emmited from the sun as possible, where the peak wavelengths within these coincide with those considered "ideal" for plant 
 growth. The array is constructed with 76% RGB, 16% IR and 8% UV as this compares well with the relative spectral 
 wavelength ratios of natural daylight. 
-The RGB LEDs are driven through the SPI interface of the [MAX7221](https://datasheets.maximintegrated.com/en/ds/MAX7219-MAX7221.pdf) LED driver IC. This driver allows intensity control through registers and also allows for an efficient PCB layout and easy programming. The UV and IR LEDs are driven through PWM control of a NPN BJT. 
+The RGB LEDs are driven through the SPI interface of the [MAX7219](https://datasheets.maximintegrated.com/en/ds/MAX7219-MAX7221.pdf) LED driver IC. This driver allows intensity control through registers and also allows for an efficient PCB layout and easy programming. The UV and IR LEDs are driven through PWM control of a NPN BJT. 
+The RGB LEDs used are the [Cree CLP6](https://docs-emea.rs-online.com/webdocs/0cdd/0900766b80cddec4.pdf). These were selected due to being not common cathode or anode, as most RGB LEDs are, and actually have individual cathodes and anodes for each LED. This was key to having them interface with the MAX7219. The UV and IR LEDs were selected based on their maximum intensity and peak wavelength. 
 # Power
 Due to the amount of LEDs being used, along with four LED driver ICs, a high power source is required. In order to allow scalability, a 12V 5A DC source is used. This powers the entirety of the system, including the Raspberry Pi. Reverse polarity protection is provided through the [IRF4905](https://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a4015355e32165197c) P-channel MOSFET. This device has a very low on resistance (20mohm), meaning there is a very low voltage drop. This is then regulated to provide the 5V for the system.
 # PCB Design
@@ -17,3 +18,9 @@ The following section details the process and thoughts behind the PCB design for
 The PCB design for the OPT3001 is simply a breakout board for the sensor, with a decoupling capacitor. It is recommended to use pull-up resistors with the I2C pins however, as the Raspberry PI GPIO pins have pull-up resistors, these are not included.
 
 _Note: When soldering the OPT3001 to the board, extreme care should be taken as the device is static sensitive. The pins are also located beneath the device so a reflow method (e.g. hot air, oven, hotplate) should be used_
+
+## Board "A"
+Board A contains the first group of LEDs - a 5x5 array consisting of 19 RGB, 4 IR and 2 UV - as well as the header for the Pi, power inlet, input for the sensor and also a connection to Board B. The LED array was designed such that as even coverage as possible from all LEDs could be achieved. Each LED is spaced 0.6" apart, thus spreading the beam coverage. The off board connections are positioned towards the opposite corner, with the high current traces placed further from the LEDs and LED driver IC. Ground planes are also in place to aid with crosstalk and noise reduction. The traces for all LED and data lines are set to 10mils, the second smallest trace size the UoG PCB fabrication can do.
+
+## Board "B", "C" and "D" 
+Boards B, C and D contain the second, third and fourth group of LEDs - identical to the first in terms of layout - along with each of their LED driver ICs. These are fed directly from the PI input on board A and from the "data out" pin on Board A's MAX7219 IC. 
