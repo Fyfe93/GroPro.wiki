@@ -7,6 +7,6 @@ The sections detail the explanations of all hardware and software implementation
 # Overview
 
 # Team Members
-* [Andrew Fyfe](GitHub.com/Fyfe93)
-* [Alasdair Robertson](github.com/TheAliRobertson)
-* [Olly Warner](GitHub.com/obwarner1)
+* [Andrew Fyfe](https://GitHub.com/Fyfe93)
+* [Alasdair Robertson](https://github.com/TheAliRobertson)
+* [Olly Warner](https://GitHub.com/obwarner1)
