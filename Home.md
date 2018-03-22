@@ -30,3 +30,4 @@ intensity appropriately. The goal is to compensate for the reduction in natural 
 artificial light, therefore continuing to stimulate photosynthesis and thus optimising plant growth.
 
 [*Olly Warner*](https://github.com/obwarner1) is responsible for circuit design, all hardware implementation and fabrication. [*Alasdair Robertson*](https://github.com/TheAliRobertson) is responsible for the core RPi3 code as well as sensor data aquisition, system evaluation and output to four MAX7219 LED Drivers for RGB LEDs and PWM output for UV & IR LEDs. [*Andrew Fyfe*](https://github.com/Fyfe93) is responsible for the Android application design, implementation and its integration with the overall system. The time for hardware and software development is divided equally across the team, allowing each component to be completed for the set deadlines. This means that more time is availiable for debugging and construction of the final product.
+
