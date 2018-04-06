@@ -29,42 +29,4 @@ various LEDs. The system correlates the changes in natural light to a relative o
 intensity appropriately. The goal is to compensate for the reduction in natural sunlight by increasing the intensity of 
 artificial light, therefore continuing to stimulate photosynthesis and thus optimising plant growth.
 
-[*Olly Warner*](https://github.com/obwarner1) is responsible for circuit design, all hardware implementation and fabrication. [*Alasdair Robertson*](https://github.com/TheAliRobertson) is responsible for the core RPi3 code as well as sensor data aquisition, system evaluation and output to four MAX7219 LED Drivers for RGB LEDs and PWM output for UV & IR LEDs. [*Andrew Fyfe*](https://github.com/Fyfe93) is responsible for the Android application design, implementation and its integration with the overall system. The time for hardware and software development is divided equally across the team, allowing each component to be completed for the set deadlines. This means that more time is availiable for debugging and construction of the final product.
-
-## Evaluation
-**1. Responsiveness of the application**
-
-
-**2. Permitted latencies**
-
-**3. Sampling rate**
-
-**4. Bus protocol**
-
-**5. How many channels?**
-
-**6. Low level implementation: kernel or user space?**
-
-**7. Data flow from hardware to GUI to output**
-
-**8. Buffering of data**
-
-**9. Buffering impacting on the real-time performance and latencies introduced**
-
-**10. Post-processing of data, latencies and processor load**
-
-**11. Number of threads and load distribution**
-
-**12. GUI implementation**
-
-**13. Class structure and unit tests**
-
-**14. Team structure**
-
-**15. Project time allocation**
-
-**16. Version control**
-
-**17. Release strategy and publication**
-
-**18. Success of the application**
+[*Olly Warner*](https://github.com/obwarner1) is responsible for all circuit design, hardware implementation and PCB design and fabrication. [*Alasdair Robertson*](https://github.com/TheAliRobertson) is responsible for the core RPi3 code as well as sensor data aquisition, system evaluation and output to four MAX7219 LED Drivers for RGB LEDs and PWM output for UV & IR LEDs. [*Andrew Fyfe*](https://github.com/Fyfe93) is responsible for the Android application design, implementation and its integration with the overall system. The time for hardware and software development is divided equally across the team, allowing each component to be completed for the set deadlines. This means that more time is availiable for debugging and construction of the final product.
