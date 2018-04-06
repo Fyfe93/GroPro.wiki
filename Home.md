@@ -34,6 +34,7 @@ artificial light, therefore continuing to stimulate photosynthesis and thus opti
 ## Evaluation
 **1. Responsiveness of the application**
 
+
 **2. Permitted latencies**
 
 **3. Sampling rate**
