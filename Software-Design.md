@@ -23,3 +23,5 @@ Whilst the Max7219 drivers prime purpose is to drive 8 bit seven segment display
 The Max7219 LED Driver class implemented in our source code appropriately initialises the drivers and uses the output from the PID control system to control the intensity levels. These intensity levels were shifted by one so as they ranged from -1 to 15, where values 0 to 15 were written to the intensity register of the Max driver and a value of -1 turned all the LED panels off completely using the shutdown function of the driver. 
 
 # OPT3001 Ambient Light Sensor
+
+As mentioned above, the OPT3001 Ambient Light Sensors operation was condensed into classes. The data was accessed using the I2C protocol, with the received information undergoing the appropriate data manipulation within the OPT sensors class.  
