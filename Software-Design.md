@@ -14,8 +14,12 @@ A PID control loop was implemented in order to adjust the LED arrays intensity d
 
 The proportional gain was set so that the system approached the desired lux level measurement slowly and in discrete steps. This was due to the nature of the project, with instantaneous reaction times not being considered crucial as they are dependent on the rise and fall of the sun. The integral term was increased after the proportional gain coefficient was set in order to arrive at a steady state error which prevented oscillations between LED array intensity states. The derivative term would be near negligible during standard operation, as the ambient light levels provided by the sun would not be changing at a fast rate. However, one was implemented for demonstration purposes in order to showcase the arrays switching on and off in correlation with the application of external light source (e.g torch). 
 
-The output of the PID programme was scaled to have a maximum output of 100 and minimum of 0, which was scaled to values between 15 and -1 and passed to the Max7219 Driver class for driver intensity implementation.         
+The output of the PID programme was scaled to have a maximum output of 100 and minimum of 0. This was scaled to values between 16 and 0 and passed to the Max7219 Driver class for driver intensity implementation.         
 
 # Max7219 LED Driver
+
+Whilst the Max7219 drivers prime purpose is to drive 8 bit seven segment displays, they can also be used to drive 64 individual LED's. Each LED implemented in this project contained a red, green and blue LED. Since each of these coloured led's can be accessed individually, different colour combinations can be achieved with different combinations of the Max chips segment and digit outputs. Each colour combination was implemented in the Max chips driver class as methods in order for ease of implementation. 
+
+The Max7219 LED Driver class implemented in our source code appropriately initialises the drivers and uses the output from the PID control system to control the intensity levels. These intensity levels were shifted by one so as they ranged from -1 to 15, where values 0 to 15 were written to the intensity register of the Max driver and a value of -1 turned all the LED panels off completely using the shutdown function of the driver. 
 
 # OPT3001 Ambient Light Sensor
