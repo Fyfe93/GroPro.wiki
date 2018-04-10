@@ -11,4 +11,4 @@ The high level networking API provided by QT uses signal and slot methods to int
 
 ## Graphical User Interface
 The graphical user interface was created using QT Creator and is contained within a QML file for the project. QML is a mark-up language for QT that makes it easy to compose a Graphical User Interface for your application. This can then be accessed from the C++ main file to communicate between front-end and back-end elements in the application. In this case it is used to send slider and button events through the TCP network connection to the server. The Slider and Button widgets were positioned using the QT Creator editor and their parameter limitations set inside the QML file. The finished GUI is shown below.
-<img src="https://github.com/Fyfe93/GroPro/blob/master/Images/GroProGui.png" alt="GroProControllerGui" width="10"/>
+<p> <img src="https://github.com/Fyfe93/GroPro/blob/master/Images/GroProGui.png" alt="GroProControllerGui" width="100"/> </p>
