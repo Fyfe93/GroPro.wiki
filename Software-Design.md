@@ -1,5 +1,7 @@
 # Software Plan
 
+<p> <br> <img src="https://github.com/Fyfe93/GroPro/blob/master/Images/Software Flow Diagram 2.0.png" alt="GroProControllerGui" width="360"/> </p>
+
 # Processing
 
 The OPT3001 continuously polls data into the RPi3 dependent on detected lux levels of ambient sunlight. This data is used to adjust the intensity of the LED array through a PID loop implementation, where the output intensity of the array will account for the decrease in light intensity experienced during sunset, and in turn, decrease during sunrise. Multithreading is also incorporated in the form of two threads, giving the RPi3 the ability to "listen" for user interaction using the Android app. The app allows the user to adjust the intensity levels of the LED matrix to the user's preference, as well as switch between warm and cold light temperatures to benefit different stages of plant growth. The use of object orientated programming was incorporated in order to encapsulate the functionality of the light sensor, LED driver, threading and Android application in order for ease of implementation in the final main programme. External dependencies required for this project include the wiringPi library, in order to access the GPIO pins of the Pi using high level commands, as well as the QT library for the necessary networking protocols. 
