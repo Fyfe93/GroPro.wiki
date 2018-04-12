@@ -27,3 +27,6 @@ Board A contains the first group of LEDs - a 5x5 array consisting of 19 RGB, 4 I
 ![](https://github.com/Fyfe93/GroPro/blob/master/Images/BoardA.png)
 ## Board "B", "C" and "D" 
 Boards B, C and D contain the second, third and fourth group of LEDs - identical to the first in terms of layout of the LEDs - along with each of their LED driver ICs. These are fed directly from the PI connector on board A and from the "data out" pin on Board A's MAX7219 IC. Ground planes are used to aid in decoupling and cross talk prevention.
+
+## BOM
+All BOM files can be found within their respective KiCad .pro files. This is done such that they can be individually exported to a CSV file to be read by your favourite component supplier (e.g. Farnell, RS, Mouser and Digikey).
