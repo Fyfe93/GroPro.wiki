@@ -8,25 +8,29 @@ No visual latency is witnessed between decrease in ambient light and increase in
 
 **3. What is the sampling rate?**
 
-For demonstration purposes, the default sampling rate of the RPi3 was implemented alongside added wait functions. This resulted in a sampling rate of around 10kHz, which allowed the system to adequately show its capabilities  Due to the nature of the task this the sampling rate is 10kHz. 
+For demonstration purposes, the default sampling rate of the RPi3 was implemented alongside added wait functions. This resulted in a sampling rate of around 10kHz, which allowed the system to adequately show its capabilities. In normal circumstances a slower sampling rate would also be suitable.
 
 **4. What bus protocol should be used (I2C, SPI, ...) and why?**
 
 The I2C bus protocol is used to communicate with the OPT3001 ambient light sensor. This was due to the ADC on the ambient light sensor requiring I2C communication as detailed in the data sheet. 
 
-This was a similar case to the Max7219 LED driver, which required the SPI bus protocol for communication.  
+This was a similar case to the Max7219 LED driver, which required the SPI bus protocol for communication. This SPI specifications were provided from the data sheet.
 
 **5. How many channels?**
 
 Two input channels are required. One for the ambient light sensor data stream and another for android application listening. 
 
-One output channel is required for communication with the Max7219 driver chip.
+One output channel is required to send instructions to the Max7219 driver chip.
 
 **6. Low level implementation: kernel or userspace and why?**
 
-Only Userspace low level implementation was required. No adjustments to the RPi3's kernel occurred.   
+Only Userspace low level implementation was required. No adjustments to the RPi3's kernel were necessary.   
 
 **7. Data flow from hardware to GUI to output with data formats, latencies, processing and conversions.**
+
+A detailed illustration can be found in our data flow diagram. The TCP connection allows a string of information to be sent from the mobile application to the server on the RaspberryPi. This is then analysed based on the index of the string to decrypt what event message was sent.
+
+The sensor values are received in the range of 0 - 8388608 which is then converted to lux using the formula stated in the data sheet. The OPT3001 can measure from 0 to 0.01 lux to 83 k lux.
 
 **8. Buffering of data: how many samples?**
 
@@ -34,17 +38,32 @@ No buffering of data is implemented in this project. Ambient light data is proce
 
 **9. How does the buffering impact on the realtime performance and how much latency is introduced?**
 
+no buffering so no impact.
+
 **10. Postprocessing of data and how that introduces latencies / processor load?**
+
+no postprocessing required as the light sensor has an appropriate signal-to-noise ratio which doesn't impact the PID control loop.
 
 **11. How many threads are needed and/or how can the load be distributed to allow a responsive application?**
 
+The GroPro requires the use of two threads, one for sensor data acquisition, PID control and light intensity control and the second for server connection and port listening. There is also shared parameters across threads which have been secured using thread safe techniques when writing to memory as seen from our code.
+
 **12. How to implement the GUI? Permitted refresh rate and latency resulted from it.**
+
+The GUI is created using QT Creator and built for an Android application using the Android SDK and JDK.
 
 **13. Structure of the software in classes, associated unit tests to turn it into reliable software**
 
+
 **14. Team structure: which roles in a team of 3 and how equal contributions are guaranteed?**
 
+Andrew Fyfe - Software development, mobile application development, networking
+Alasdair Robertson - Software development, sensor data acquisition, PID control
+Oliver Warner - Circuit design, PCB design, assembly and hardware testing.
+
 **15. How much time is allocated to hard, software and debugging and how is this interleaved?**
+
+Software was conceptualised whilst hardware test boards were in development. Software algorithms and hardware interfacing were worked on once test boards were complete. Mobile application developed in parallel with other tasks and tested on Samsung S7 edge and RaspberryPi connected to local network. Final boards were completed a month before due date to allow the remaining the time to debug and bring together individual software elements to produce the final working system.
 
 **16. Which version control software is used? How are releases / milestones done and numbered?**
 
