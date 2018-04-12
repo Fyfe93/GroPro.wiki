@@ -15,4 +15,4 @@ The graphical user interface was created using QT Creator and is contained withi
 # Final Result
 The finished GUI is shown below:
 
-<p> <br> <img src="https://github.com/Fyfe93/GroPro/blob/master/Images/GroProGui.png" alt="GroProControllerGui" width="360"/> </p>
+<p> <br> <img src="https://github.com/Fyfe93/GroPro/blob/master/Media/Images/ProjectImages/GroProGui.png" alt="GroProControllerGui" width="360"/> </p>
