@@ -20,11 +20,11 @@ The following section details the process and thoughts behind the PCB design for
 The PCB design for the OPT3001 is simply a breakout board for the sensor, with a relevant decoupling capacitors, pull-up resistors, switchable address and the connector to the main board.
 _Note: When soldering the OPT3001 to the board, extreme care should be taken as the device is static and heat sensitive. The pins are also located beneath the device so a reflow method (e.g. hot air, oven, hotplate) should be used where possible_
 
-![](https://github.com/Fyfe93/GroPro/blob/master/Images/OPT3001PCB.png)
+![](https://github.com/Fyfe93/GroPro/blob/master/Media/Images/ProjectImages/OPT3001PCB.png)
 
 ## Board "A"
 Board A contains the first group of LEDs - a 5x5 array consisting of 19 RGB, 4 IR and 2 UV - as well as the header for the Pi, 2.1mm DC power inlet, input for the sensor and also a connection to Board B. The LED array was designed such that as even coverage as possible from all LEDs could be achieved. Each LED is spaced 0.6" apart, thus spreading the beam coverage. The off board connections are positioned towards the opposite corner, with the high current traces placed further from the LEDs and LED driver IC. Ground planes are also in place to aid with crosstalk and noise reduction. The traces for all LED and data lines are set to 10mils, the second smallest trace size the UoG PCB fabrication can do.
-![](https://github.com/Fyfe93/GroPro/blob/master/Images/BoardA.png)
+![](https://github.com/Fyfe93/GroPro/blob/master/Media/Images/ProjectImages/BoardA.png)
 ## Board "B", "C" and "D" 
 Boards B, C and D contain the second, third and fourth group of LEDs - identical to the first in terms of layout of the LEDs - along with each of their LED driver ICs. These are fed directly from the PI connector on board A and from the "data out" pin on Board A's MAX7219 IC. Ground planes are used to aid in decoupling and cross talk prevention.
 
