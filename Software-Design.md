@@ -1,6 +1,6 @@
 # Software Plan
 
-<p> <br> <img src="https://github.com/Fyfe93/GroPro/blob/master/Images/Software Flow Diagram 2.0.png" alt="GroProControllerGui" width="750"/> </p>
+<p> <br> <img src="https://github.com/Fyfe93/GroPro/blob/master/Media/Images/ProjectImages/Software Flow Diagram 2.0.png" alt="GroProControllerGui" width="750"/> </p>
 
 # Processing
 
