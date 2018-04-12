@@ -4,6 +4,7 @@ The hardware design is split into four seperate boards, each containing 25 LEDs 
 # Ambient Light Sensor
 Ambient light sensors are used to continually monitor the levels of sunlight available to the plant in question. 
 Texas Instruments [OPT3001](http://www.ti.com/lit/ds/symlink/opt3001.pdf) IC is used as the ambient light sensor, data of which can be accessed through the I2C bus protocol. This data is then processed by the Pi to achieve the desired results. The sensor can process different levels of ambient light every 100ms, which is in excess of our required processing requirements, although is useful for demonstration purposes. The sampling rate for the sensors, therefore, is 10Hz. The accompanying components for the sensor are as follows: 10uF and 100nF capacitors to decouple the V+; three 10K pull-up resistors on the I2C pins; a 0 ohm resistor to select the address (either 0x45 or 0x44, depending on whether the address pin is set to logic high or low). 
+
 ![](https://github.com/Fyfe93/GroPro/blob/master/Images/OPT3001.png)
 # LEDs & LED Driver
 The output LED array consists of 100 LED packages: a mix of UV, RGB and IR LEDs. This is in order to account for as much of the wavespecturm emmited from the sun as possible, where the peak wavelengths within these coincide with those considered "ideal" for plant 
