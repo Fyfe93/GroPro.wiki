@@ -12,7 +12,7 @@ The high level networking API provided by QT is set up to use QT signal and slot
 ## Graphical User Interface
 The graphical user interface was created using QT Creator and is contained within a QML file for the project. QML is a mark-up language for QT that makes it easy to compose a Graphical User Interface for your application. This can then be accessed from the C++ main file to communicate between front-end and back-end elements in the application. In this case it is used to send slider and button events through the TCP network connection to the server on the RaspberryPi. The Slider and Button widgets were positioned using the QT Creator editor and their parameter limitations set inside the QML file. An IP address text input is also included in the design to allow the user to connect to the RaspberryPi for different wifi networks. 
 
-#Final Result
+# Final Result
 The finished GUI is shown below:
 
 <p> <br> <img src="https://github.com/Fyfe93/GroPro/blob/master/Images/GroProGui.png" alt="GroProControllerGui" width="360"/> </p>
