@@ -55,6 +55,15 @@ The standard refresh rate of the GUI is 24-60FPS set by the Android/IOS device.
 
 **13. Structure of the software in classes, associated unit tests to turn it into reliable software**
 
+The key elements of the software's functionality have been encapsulated into classes for ease in implementation in source code. These can be found in the software folder as: 
+
+* OPT Class
+* Max7221Driver Class
+* GroProServer Class
+* PIDControl Class
+* Pwm Class 
+
+Unit tests were implemented for each class to ensure correct functionality. These can be found in the Unit Tests directory. 
 
 **14. Team structure: which roles in a team of 3 and how equal contributions are guaranteed?**
 
