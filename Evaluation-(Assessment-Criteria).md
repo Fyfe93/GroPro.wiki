@@ -63,7 +63,7 @@ The key elements of the software's functionality have been encapsulated into cla
 * PIDControl Class
 * Pwm Class 
 
-Unit tests were implemented for each class to ensure correct functionality. These can be found in the Unit Tests directory. 
+Unit tests were implemented for each class to ensure correct functionality. The tests can be found in the directory for each class. 
 
 **14. Team structure: which roles in a team of 3 and how equal contributions are guaranteed?**
 
