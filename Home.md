@@ -5,7 +5,7 @@ Here you will find all documentation and relevant information about the GroPro -
 The sections detail the explanations of all hardware and software implementations in order to help you with cloning this project and understanding it as best as possible.
 
 # GroPro
-Adaptive Artificial Sunlight Radiator to Provide Optimum Photosynthetic Results in Plant Growing Applications.
+_Adaptive artificial sunlight radiator to provide optimum photosynthetic results in plant growing applications._
 
 ## Overview
 
