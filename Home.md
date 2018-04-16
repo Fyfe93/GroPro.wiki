@@ -9,7 +9,7 @@ Build and user Instructions can be found in the 'Software', 'Hardware' and 'Andr
 # GroPro
 _Adaptive artificial sunlight radiator to provide optimum photosynthetic results in plant growing applications._
 
-## Overview
+## Project Overview
 
 The aim of this project is to design an adaptive lighting system for optimising plant growth. 
 It provides improved usability over standard lighting systems that are currently available as the user can control and 
@@ -25,5 +25,5 @@ artificial light, therefore continuing to stimulate photosynthesis and thus opti
 
 [*Olly Warner*](https://github.com/obwarner1) is responsible for all circuit design, hardware implementation and PCB design and fabrication. [*Alasdair Robertson*](https://github.com/TheAliRobertson) is responsible for the core RPi3 code as well as sensor data aquisition, system evaluation and output to four MAX7219 LED Drivers for RGB LEDs and PWM output for UV & IR LEDs. [*Andrew Fyfe*](https://github.com/Fyfe93) is responsible for the Android application design, implementation and its integration with the overall system. The time for hardware and software development is divided equally across the team, allowing each component to be completed for the set deadlines. This means that more time is availiable for debugging and construction of the final product.
 
-
+## System Overview
 <img src="https://github.com/Fyfe93/GroPro/blob/master/Media/Images/ProjectImages/GroProLabelled.png" width="400">
