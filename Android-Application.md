@@ -19,7 +19,7 @@ The finished GUI is shown below:
 
 # Installation Instructions
 
-1. Download APK from the [*MobileAppSoftware*](https://github.com/Fyfe93/GroPro/MobileAppSoftware) directory
+1. Download APK from the [*MobileAppSoftware*](https://github.com/Fyfe93/GroPro/tree/master/MobileAppSoftware) directory
 2. Make sure APK is moved to Android device
 3. Install APK and make sure download from unknown sources is enabled in settings
 4. The app should now be installed and an icon visible on the home-screen
