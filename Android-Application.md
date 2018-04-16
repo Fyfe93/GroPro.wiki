@@ -16,3 +16,12 @@ The graphical user interface was created using QT Creator and is contained withi
 The finished GUI is shown below:
 
 <p> <br> <img src="https://github.com/Fyfe93/GroPro/blob/master/Media/Images/ProjectImages/GroProGui.png" alt="GroProControllerGui" width="360"/> </p>
+
+# Installation Instructions
+
+1. Download APK from the MobileAppSoftware directory
+2. Make sure APK is moved to Android device
+3. Install APK and make sure download from unknown sources is enabled in settings
+4. The app should now be installed and an icon visible on the home-screen
+5. To use the app, tap on the icon to launch the program
+
