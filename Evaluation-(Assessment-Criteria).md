@@ -73,7 +73,7 @@ Unit tests were implemented for each class to ensure correct functionality. The 
 
 **15. How much time is allocated to hard, software and debugging and how is this interleaved?**
 
-Software was conceptualised whilst hardware test boards were in development. Most of conceptualisation and planning took place in January. Software algorithms and hardware interfacing were worked on once test boards were completed in February. The Mobile application was developed in parallel with other tasks and tested on a Samsung S7 edge and RaspberryPi connected to local network. Final boards were completed a month before due date to allow the remaining time to debug and bring together individual software elements to produce the final working system. This was completed at the beginning of April.
+Software was conceptualised whilst hardware test boards were in development. Most of conceptualisation and planning took place in January. Software algorithms and hardware interfacing were worked on once test boards were completed in February. The Mobile application was developed in parallel with other tasks and tested on a Samsung S7 edge and RaspberryPi connected to local network. Final boards were completed a month before due date to allow the remaining time to debug and bring together individual software elements to produce the final working system. This was completed by the beginning of April.
 
 **16. Which version control software is used? How are releases / milestones done and numbered?**
 
