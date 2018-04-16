@@ -26,7 +26,11 @@ The Max7219 LED Driver class implemented in our source code appropriately initia
 
 # OPT3001 Ambient Light Sensor
 
-As mentioned above, the OPT3001 Ambient Light Sensors operation was condensed into classes. The data was accessed using the I2C protocol, with the received information undergoing the appropriate data manipulation within the OPT sensors class.  
+As mentioned above, the OPT3001 Ambient Light Sensors operation was condensed into classes. The data was accessed using the I2C protocol, with the received information undergoing the appropriate data manipulation within the OPT sensors class. 
+
+# Class UML Diagram
+
+<p> <br> <img src="https://github.com/Fyfe93/GroPro/blob/master/Media/Images/ProjectImages/GroProClassUMLDiagram.png" alt="GroProControllerGui" width="750"/> </p> 
 
 # Running the Program
 
