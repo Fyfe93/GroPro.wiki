@@ -4,7 +4,7 @@ Here you will find all documentation and relevant information about the GroPro -
 
 The sections detail the explanations of all hardware and software implementations in order to help you with cloning this project and understanding it as best as possible.
 
-Build and user Instructions can be found in the 'Software', 'Hardware' and 'Mobile Application' sections of this Wiki.
+Build and user Instructions can be found in the 'Software', 'Hardware' and 'Android Application' sections of this Wiki.
 
 # GroPro
 _Adaptive artificial sunlight radiator to provide optimum photosynthetic results in plant growing applications._
