@@ -40,4 +40,4 @@ To run the overall program follow the steps below:
 3. Install wiringPi library
 4. Go to the GroProMain directory
 5. run `make`
-6. run `make run`
+6. run `./GroProMain`
