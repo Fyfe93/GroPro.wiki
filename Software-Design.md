@@ -30,7 +30,7 @@ As mentioned above, the OPT3001 Ambient Light Sensors operation was condensed in
 
 # Class UML Diagram
 
-<p> <br> <img src="https://github.com/Fyfe93/GroPro/blob/master/Media/Images/ProjectImages/GroProClassUMLDiagram.png" alt="GroProControllerGui" width="750"/> </p> 
+<p> <br> <img src="https://github.com/Fyfe93/GroPro/blob/master/Media/Images/ProjectImages/GroProClassUMLDiagram2.0.png" alt="GroProControllerGui" width="750"/> </p> 
 
 # Running the Program
 
