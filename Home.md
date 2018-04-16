@@ -1,4 +1,4 @@
-Welcome to the GroPro Wiki!
+**Welcome to the GroPro Wiki!**
 
 Here you will find all documentation and relevant information about the GroPro - an adaptive artificial sunlight radiator to provide optimum photosynthetic results in plant growing applications.
 
