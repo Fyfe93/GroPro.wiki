@@ -27,3 +27,13 @@ The Max7219 LED Driver class implemented in our source code appropriately initia
 # OPT3001 Ambient Light Sensor
 
 As mentioned above, the OPT3001 Ambient Light Sensors operation was condensed into classes. The data was accessed using the I2C protocol, with the received information undergoing the appropriate data manipulation within the OPT sensors class.  
+
+# Running the Program
+
+To run the overall program follow the steps below:
+1. Connect Appropriate Hardware to RaspberryPi 3 model B
+2. Clone the GroPro Repo onto RaspberryPi
+3. Install wiringPi library
+4. Go to the GroProMain directory
+5. run `make`
+6. run `make run`
