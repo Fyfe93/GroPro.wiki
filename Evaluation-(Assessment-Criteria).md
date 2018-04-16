@@ -50,7 +50,7 @@ The GroPro requires the use of two threads, one for sensor data acquisition, PID
 
 **12. How to implement the GUI? Permitted refresh rate and latency resulted from it.**
 
-The GUI is created using QT Creator and built for an Android application using the Android SDK and JDK. The application is launched from the Android/IOS device.
+The GUI is created using QT Creator and built for an Android application using the Android SDK and JDK. The application is launched from the Android/IOS device. An APK can be downloaded from this Git repo and easily installed on an Android device.
 The standard refresh rate of the GUI is 24-60FPS set by the Android/IOS device.
 
 **13. Structure of the software in classes, associated unit tests to turn it into reliable software**
@@ -73,11 +73,11 @@ Unit tests were implemented for each class to ensure correct functionality. The 
 
 **15. How much time is allocated to hard, software and debugging and how is this interleaved?**
 
-Software was conceptualised whilst hardware test boards were in development. Software algorithms and hardware interfacing were worked on once test boards were complete. Mobile application developed in parallel with other tasks and tested on Samsung S7 edge and RaspberryPi connected to local network. Final boards were completed a month before due date to allow the remaining the time to debug and bring together individual software elements to produce the final working system.
+Software was conceptualised whilst hardware test boards were in development. Most of conceptualisation and planning took place in January. Software algorithms and hardware interfacing were worked on once test boards were completed in February. The Mobile application was developed in parallel with other tasks and tested on a Samsung S7 edge and RaspberryPi connected to local network. Final boards were completed a month before due date to allow the remaining time to debug and bring together individual software elements to produce the final working system. This was completed at the beginning of April.
 
 **16. Which version control software is used? How are releases / milestones done and numbered?**
 
-Git was used to control versions and commit changes to the online repository. Releases were constrained to the "Master" branch with other developments contained on the development branch. When developments were completed they were merged to the Master branch.
+Git was used to control versions and commit changes to the online repository. Releases were constrained to the "Master" branch with other developments contained on the development branch. When developments were completed they were merged to the Master branch. Informative comments were also given for each commit to explain the changes.
 
 **17. What is the release strategy / publication / publicity? How is that measured and deemed to be successful?**
 
@@ -85,4 +85,4 @@ Social media platforms (Twitter, Instagram and Youtube) were used to provide upd
 
 **18. Measurement of success of the application in the context of the problem given and evaluation of it.**
 
-The application is evaluated on its ability to adjust its brightness to changes in ambient light. This is shown in the demonstration to appropriately dim when light levels increase and brighten when light levels decrease. The mobile application directly adjusts brightness levels and colour temperature and responds efficiently when a quality internet connection is established.
+The application is evaluated on its ability to adjust its brightness to changes in ambient light. This is shown in the demonstration to appropriately dim when light levels increase and brighten when light levels decrease to sustain a consistent overall light intensity for the plant. The mobile application directly adjusts brightness levels and colour temperature to the user's preference and responds efficiently when a quality internet connection is established.
